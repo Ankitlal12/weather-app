@@ -1,0 +1,86 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+   <link rel="stylesheet" href="Ankit_lal_Shrestha _2408477.css">
+    <script
+      src="https://kit.fontawesome.com/4250ab34db.js"
+      crossorigin="anonymous"
+    ></script>
+  
+  </head>
+  <body>
+    <div class="con">   
+              
+        <div class="details">
+          Weather  Details
+        </div>
+        <div class="data-container">
+           <div class="date">
+              <p>Time</p>
+           </div>  
+           <div class="city_name">
+              <p class="cityname">London</p>
+           </div>
+           
+            <input type="text"placeholder="enter your city name" class="city">
+            <button  onclick="getWeather()"class="btn">
+              
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <button class="pastdata" onclick="showdata()">View past 7 days data</button>
+
+            <div class="pasthistory">
+              <h1>HISTORY</h1>
+              <button class="closed" onclick="closeData()"> go back</button>
+
+              <table border="2px">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Temperature</th>
+                    <th>Humidity</th>
+                    <th>Wind Speed</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- Past 7 days record data goes here -->
+                </tbody>
+              </table>
+              
+            </div>
+
+
+
+          <div class="another">
+            <div class="humidity">
+               <img src="https://raw.githubusercontent.com/aasimk910/weather-icon/9c4adfedb3eb7d9c50f981e89a739c05c3a3ae75/humidity.png" alt="" class="imghumid">
+              
+               <p class="p1">20%</p>
+            </div> 
+            <div class="Temperature">
+                <h1 class="temp">°C</h1>      
+            </div>
+            <div class="Wind">
+                <img src="https://raw.githubusercontent.com/aasimk910/weather-icon/9c4adfedb3eb7d9c50f981e89a739c05c3a3ae75/wind.png" class="imgwind"> 
+                <p class="winds">km/hr</p>
+            </div>
+            <div  class="Pressure">
+                <img src="https://raw.githubusercontent.com/aasimk910/weather-icon/9c4adfedb3eb7d9c50f981e89a739c05c3a3ae75/pressure.png" class="imgpressure">
+                <p id="pressure">Pascal</p>
+            </div>
+            <div class="Condition">
+                <p id="condition">Condition</p>
+                <img src="" class="weatherIcon">
+            </div>   
+             
+        </div>
+        </div>
+        <footer class="footer"> Ankit Lal Shrestha © 2408477 . All rights reserved.</footer>
+        
+    </div>
+     
+   <script src="Ankit_lal_Shrestha_2408477.js"></script>
+ </body>
+</html>
